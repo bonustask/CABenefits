@@ -1,0 +1,30 @@
+# FindHelpCA
+
+> Independent Canadian benefits and community support directory. FindHelpCA is not a government website and does not determine eligibility or administer benefits.
+
+The site helps people find official program information and local services across all 13 provinces and territories. Guides are educational, not legal, medical or financial advice. Verify current rules, rates, deadlines and eligibility with the administering agency; use official sources linked in the guides. Sponsored offers are separate from government benefits.
+
+## Main directory
+
+- [Find benefits and local support across Canada](https://www.findhelpca.com/): Find local and national services for housing, food, income, disability, legal aid and other needs.
+
+## Benefits and housing guides
+
+- [How to Apply for EI in Canada](https://www.findhelpca.com/blog/how-to-apply-for-ei-canada.html): Regular EI, sickness benefits, eligibility, application steps, biweekly reports and loss of benefits.
+- [Disability Tax Credit in Canada](https://www.findhelpca.com/blog/disability-tax-credit.html): Eligibility, qualifying conditions and how to apply.
+- [Portable Housing Benefit in Canada](https://www.findhelpca.com/blog/portable-housing-benefit.html): Rent assistance and provincial application pathways.
+- [Subsidized Housing in Ontario](https://www.findhelpca.com/blog/subsidized-housing-ontario.html): Housing waitlists and local application links.
+- [Cheapest Places to Rent in Canada](https://www.findhelpca.com/blog/cheapest-places-to-rent-in-canada.html): Canadian rental affordability guide.
+
+## Other guides
+
+- [Self-Defence Laws in Canada](https://www.findhelpca.com/blog/self-defence-laws-canada.html): General information about Canadian self-defence law.
+- [Black Friday Phone and Internet Deals in Canada](https://www.findhelpca.com/blog/black-friday-phone-internet-deals-canada.html): Seasonal Canadian telecom offers; verify current prices and availability.
+
+## Tools
+
+- [Disability Tax Credit Condition Checker](https://www.findhelpca.com/tools/dtc-condition-checker.html): Searchable educational tool; only the CRA determines eligibility.
+
+## Sitemap
+
+- [XML sitemap](https://www.findhelpca.com/sitemap.xml): Public pages available for discovery.
