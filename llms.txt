@@ -10,6 +10,9 @@ The site helps people find official program information and local services acros
 
 ## Benefits and housing guides
 
+- [How to Apply for ODSP in Ontario](https://www.findhelpca.com/blog/how-to-apply-for-odsp-ontario.html): Ontario disability income support, financial eligibility, medical forms, income reporting and appeals.
+- [How to Apply for Ontario Works](https://www.findhelpca.com/blog/how-to-apply-for-ontario-works.html): Financial assistance in Ontario, eligibility, emergency help, monthly reporting, work requirements and appeals.
+
 - [How to Apply for EI in Canada](https://www.findhelpca.com/blog/how-to-apply-for-ei-canada.html): Regular EI, sickness benefits, eligibility, application steps, biweekly reports and loss of benefits.
 - [Disability Tax Credit in Canada](https://www.findhelpca.com/blog/disability-tax-credit.html): Eligibility, qualifying conditions and how to apply.
 - [Portable Housing Benefit in Canada](https://www.findhelpca.com/blog/portable-housing-benefit.html): Rent assistance and provincial application pathways.
