@@ -10,6 +10,8 @@ The site helps people find official program information and local services acros
 
 ## Benefits and housing guides
 
+- [Ontario Works payment dates and bank deposit times](https://www.findhelpca.com/blog/ontario-works-payment-dates-bank-deposit-times.html): Official 2026–2027 dates, community-reported bank timing, payment delays, caseworker contact and local office finder.
+
 - [Government benefits for Canadians with no income](https://www.findhelpca.com/blog/government-benefits-no-income-canada.html): Federal benefits, income assistance across all 13 provinces and territories, tax filing and emergency help.
 - [Hidden ODSP benefits](https://www.findhelpca.com/blog/hidden-odsp-benefits.html): Special diet allowance, medical transportation, health coverage, employment and local assistance.
 - [Hidden Ontario Works benefits](https://www.findhelpca.com/blog/hidden-ontario-works-benefits.html): Health benefits, special diets, employment supports, rent deposits and local discretionary assistance.
